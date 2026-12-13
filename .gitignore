@@ -1,0 +1,9 @@
+# Local research and planning notes. They contain details of the development
+# machine (installed apps, local paths). Remove these lines to track them.
+docs/research/
+docs/planning/
+
+# Build products
+.build/
+build/
+.DS_Store
